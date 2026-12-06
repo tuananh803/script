@@ -276,7 +276,7 @@ local line2 = newLine(resultGroup, 2, tostring(MONEY_MIN), tostring(MONEY_MIN), 
 -- nằm sát bên trái số tiền, đi theo số khi trượt / mờ dần.
 local DOLLAR_IMAGE = {
 	ID      = "rbxassetid://138286298440578", -- ID ảnh logo tiền
-	SIZE    = 0.78,  -- cỡ ảnh (vuông) so với cỡ chữ; tăng = logo to hơn
+	SIZE    = 0.80,  -- cỡ ảnh (vuông) so với cỡ chữ; tăng = logo to hơn
 	GAP     = -0.09, -- khoảng cách giữa ảnh và số (âm vì ảnh có viền trong suốt rộng 2 bên)
 	DY      = 0.07,  -- dịch logo xuống (+) / lên (-) cho thẳng hàng với chữ số
 	PAD     = 0.29,  -- phần trong suốt mỗi bên của ảnh (tỉ lệ cỡ ảnh) - dùng để căn giữa cả cụm "logo + số"
@@ -286,7 +286,7 @@ local DOLLAR_IMAGE = {
 	OUTLINE = S.OUTLINE_THICKNESS,          -- độ dày viền thêm (px)
 	OUTLINE_COLOR = S.OUTLINE_COLOR,        -- màu viền = S.OUTLINE_COLOR
 	OUTLINE_TRANSPARENCY = 1,               -- 1 = tắt viền thêm
-	SHADOW_SCALE = 0.3,                     -- độ lệch bóng so với bóng chữ (nhỏ = bóng mỏng; 0 = không bóng)
+	SHADOW_SCALE = 0.5,                     -- độ lệch bóng so với bóng chữ (nhỏ = bóng mỏng; 0 = không bóng)
 	-- bóng: màu S.SHADOW_COLOR, độ trong suốt S.SHADOW_TRANSPARENCY, lệch xuống-phải layout.shadowDy (giống bóng của chữ)
 }
 
