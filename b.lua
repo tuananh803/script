@@ -285,8 +285,8 @@ local DOLLAR_IMAGE = {
 	-- Muốn bật viền thêm: đặt OUTLINE_TRANSPARENCY = S.OUTLINE_TRANSPARENCY (hoặc số 0..1).
 	OUTLINE = S.OUTLINE_THICKNESS,          -- độ dày viền thêm (px)
 	OUTLINE_COLOR = S.OUTLINE_COLOR,        -- màu viền = S.OUTLINE_COLOR
-	OUTLINE_TRANSPARENCY = 1,               -- 1 = tắt viền thêm
-	SHADOW_SCALE = 0.3,                     -- độ lệch bóng so với bóng chữ (nhỏ = bóng mỏng; 0 = không bóng)
+	OUTLINE_TRANSPARENCY = 0.5,               -- 1 = tắt viền thêm
+	SHADOW_SCALE = 0.0016,                     -- độ lệch bóng so với bóng chữ (nhỏ = bóng mỏng; 0 = không bóng)
 	-- bóng: màu S.SHADOW_COLOR, độ trong suốt S.SHADOW_TRANSPARENCY, lệch xuống-phải layout.shadowDy (giống bóng của chữ)
 }
 
