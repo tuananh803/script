@@ -277,7 +277,7 @@ local line2 = newLine(resultGroup, 2, tostring(MONEY_MIN), tostring(MONEY_MIN), 
 local DOLLAR_IMAGE = {
 	ID      = "rbxassetid://138286298440578", -- ID ảnh logo tiền
 	SIZE    = 0.85,  -- cỡ ảnh (vuông) so với cỡ chữ; tăng = logo to hơn
-	GAP     = -0.11, -- khoảng cách giữa ảnh và số (âm vì ảnh có viền trong suốt rộng 2 bên)
+	GAP     = -0.15, -- khoảng cách giữa ảnh và số (âm vì ảnh có viền trong suốt rộng 2 bên)
 	DY      = 0.07,  -- dịch logo xuống (+) / lên (-) cho thẳng hàng với chữ số
 	PAD     = 0.29,  -- phần trong suốt mỗi bên của ảnh (tỉ lệ cỡ ảnh) - dùng để căn giữa cả cụm "logo + số"
 	-- Viền + bóng LẤY Y HỆT của chữ (đổi trong bảng S ở đầu file là logo đổi theo):
