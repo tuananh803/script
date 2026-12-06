@@ -55,9 +55,9 @@ local S = {
 	SAMPLE_PLAIN = "Redeemed <PremiumBoxS2>!", -- chữ mẫu (lấy từ ảnh minh họa) để đo cỡ chữ
 	FONT = Enum.Font.SourceSansSemibold,
 	WHITE = Color3.fromRGB(255, 255, 255),
-	YELLOW_HEX = "#FFD400",       -- vàng rgb(255, 212, 0)
+	YELLOW_HEX = "#FFD81A",       -- vàng rgb(255, 212, 0)
 	WHITE_HEX = "#FFFFFF",       -- dấu ! ở cuối luôn màu trắng
-	GREEN = Color3.fromRGB(76, 255, 51), -- xanh
+	GREEN = Color3.fromRGB(112, 255, 92), -- xanh
 	PURPLE = Color3.fromRGB(235, 52, 220), -- màu hồng tím cho ƒ (lấy từ ảnh minh họa)
 	POS_Y = 0.228,               -- tâm dòng "Redeemed": 22.8% chiều cao màn hình (đo từ ảnh 3)
 	WIDTH_RATIO = 0.899,         -- bề rộng chữ mẫu / chiều cao màn hình (647 / 720 trên ảnh minh họa)
@@ -151,7 +151,7 @@ local catcher = create("TextButton", {
 })
 
 -- Rương (ảnh) - giữ tỉ lệ vuông, cỡ theo màn hình
-local CHEST_SIZE = UDim2.fromScale(0.67, 0.67)
+local CHEST_SIZE = UDim2.fromScale(0.80, 0.80)
 local chest = create("ImageLabel", {
 	Name = "Chest",
 	AnchorPoint = Vector2.new(0.5, 0.5),
