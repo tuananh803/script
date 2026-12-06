@@ -34,7 +34,7 @@ local FRAG_MIN,  FRAG_MAX  = 2000, 3000     -- số ƒ random
 local SHAKE_COUNT = 13
 local SHAKE_TIME  = 1.5
 local SHAKE_ANGLE = 10
-local POP_SCALE   = 1.13 -- rương to lên 1 chút trước khi lắc (1.13 = to hơn 13%)
+local POP_SCALE   = 1. -- rương to lên 1 chút trước khi lắc (1.13 = to hơn 13%)
 local POP_TIME    = 0.2  -- thời gian to lên
 local GROW_TIME   = 0.3  -- rương phóng to + mờ dần (0.3s)
 local WHITE_START = 0.2  -- đến giây 0.2 của lúc phóng to thì bật luôn màn hình trắng (không chờ rương phóng to xong)
@@ -155,7 +155,7 @@ local CHEST_SIZE = UDim2.fromScale(0.60, 0.65)
 local chest = create("ImageLabel", {
 	Name = "Chest",
 	AnchorPoint = Vector2.new(0.5, 0.5),
-	Position = UDim2.fromScale(0.5, 0.565),
+	Position = UDim2.fromScale(0.5, 0.580),
 	Size = CHEST_SIZE,
 	BackgroundTransparency = 1,
 	Image = toAsset(CHEST_IMAGE_ID),
