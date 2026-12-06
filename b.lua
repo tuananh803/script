@@ -34,7 +34,7 @@ local FRAG_MIN,  FRAG_MAX  = 2000, 3000     -- số ƒ random
 local SHAKE_COUNT = 13
 local SHAKE_TIME  = 1.5
 local SHAKE_ANGLE = 10
-local POP_SCALE   = 1. -- rương to lên 1 chút trước khi lắc (1.13 = to hơn 13%)
+local POP_SCALE   = 1.14 -- rương to lên 1 chút trước khi lắc (1.13 = to hơn 13%)
 local POP_TIME    = 0.2  -- thời gian to lên
 local GROW_TIME   = 0.3  -- rương phóng to + mờ dần (0.3s)
 local WHITE_START = 0.2  -- đến giây 0.2 của lúc phóng to thì bật luôn màn hình trắng (không chờ rương phóng to xong)
