@@ -151,7 +151,7 @@ local catcher = create("TextButton", {
 })
 
 -- Rương (ảnh) - giữ tỉ lệ vuông, cỡ theo màn hình
-local CHEST_SIZE = UDim2.fromScale(0.70, 0.75)
+local CHEST_SIZE = UDim2.fromScale(0.60, 0.65)
 local chest = create("ImageLabel", {
 	Name = "Chest",
 	AnchorPoint = Vector2.new(0.5, 0.5),
